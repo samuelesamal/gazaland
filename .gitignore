@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Old template copies (not used by the site)
+assets1/
+html1/
+assets/images/backgrounds/Studiova-1.0-2.0/
+
+# Private / generated
+data/
+_review/

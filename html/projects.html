@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <script>
+    (function () {
+      const theme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects – Gazaland UOX | A Home for Every Youth Online</title>
+  <meta name="description" content="Explore Gazaland UOX's youth empowerment, mental health advocacy, and digital safety projects in Uganda.">
+  <link rel="shortcut icon" type="image/png" href="../assets/images/logos/gazaland-logo.png" />
+  <link rel="stylesheet" href="../assets/libs/owl.carousel/dist/assets/owl.carousel.min.css">
+  <link rel="stylesheet" href="../assets/libs/aos-master/dist/aos.css">
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/gazaland-theme.css" />
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header border-4 border-primary border-top position-fixed start-0 top-0 w-100">
+    <div class="container">
+      <div class="header-wrapper d-flex align-items-center justify-content-between">
+        <div class="logo">
+          <a href="index.html">
+            <img src="../assets/images/logos/gazaland-logo.png" alt="Gazaland UOX" class="img-fluid" style="max-height:55px;">
+          </a>
+        </div>
+
+        <!-- Desktop Navigation: Inline Flex -->
+        <nav class="d-none d-lg-flex align-items-center">
+          <ul class="header-nav list-unstyled mb-0">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about-us.html" class="nav-link">About</a></li>
+            <li><a href="projects.html" class="nav-link active">Projects</a></li>
+            <li><a href="buddy-groups.html" class="nav-link">Buddy Groups</a></li>
+            <li><a href="blog.html" class="nav-link">Gallery</a></li>
+            <li><a href="index.html#programs" class="nav-link">Programs</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Desktop Buttons -->
+        <div class="d-none d-lg-flex align-items-center gap-3">
+          <button id="theme-toggle" class="btn btn-secondary round-45 p-2 d-flex align-items-center justify-content-center border-0" type="button" aria-label="Toggle theme">
+            <iconify-icon id="theme-toggle-icon" icon="solar:sun-2-line-duotone" class="fs-7 text-dark"></iconify-icon>
+          </button>
+          <a href="contact.html" class="btn btn-outline-light border-dark text-dark fs-5 px-4 py-2 hover-white">Join Us</a>
+          <a href="index.html#get-involved" class="btn btn-primary fs-5 px-4 py-2 text-white">Get Involved</a>
+        </div>
+
+        <!-- Mobile Toggler & Dropdown Sidebar -->
+        <div class="d-lg-none d-flex align-items-center gap-2">
+          <button id="theme-toggle-mobile" class="btn btn-secondary round-45 p-2 d-flex align-items-center justify-content-center border-0" type="button" aria-label="Toggle theme">
+            <iconify-icon id="theme-toggle-icon-mobile" icon="solar:sun-2-line-duotone" class="fs-7 text-dark"></iconify-icon>
+          </button>
+          <div class="btn-group">
+            <button
+              class="btn btn-secondary toggle-menu round-45 p-2 d-flex align-items-center justify-content-center bg-white rounded-circle"
+              type="button" data-bs-toggle="dropdown" data-bs-auto-close="true" aria-expanded="false">
+              <iconify-icon icon="solar:hamburger-menu-line-duotone" class="menu-icon fs-8 text-dark"></iconify-icon>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end p-4">
+              <div class="d-flex flex-column gap-6">
+                <div class="hstack justify-content-between border-bottom pb-6">
+                  <p class="mb-0 fs-5 text-dark">Menu</p>
+                  <button type="button" class="btn-close opacity-75" aria-label="Close"></button>
+                </div>
+                <div class="d-flex flex-column gap-3">
+                  <ul class="header-menu list-unstyled mb-0 d-flex flex-column gap-2">
+                    <li class="header-item">
+                      <a href="index.html" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><img
+                          src="../assets/images/svgs/secondary-leaf.svg" alt="" width="20" height="20"
+                          class="img-fluid animate-spin">Home</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="about-us.html" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><img
+                          src="../assets/images/svgs/secondary-leaf.svg" alt="" width="20" height="20"
+                          class="img-fluid animate-spin">About</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="projects.html" aria-current="true"
+                        class="header-link active hstack gap-2 fs-7 fw-bold text-dark"><img
+                          src="../assets/images/svgs/secondary-leaf.svg" alt="" width="20" height="20"
+                          class="img-fluid animate-spin">Projects</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="buddy-groups.html"
+                        class="header-link hstack gap-2 fs-7 fw-bold text-dark"><img
+                          src="../assets/images/svgs/secondary-leaf.svg" alt="" width="20" height="20"
+                          class="img-fluid animate-spin">Buddy Groups</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="blog.html" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><img
+                          src="../assets/images/svgs/secondary-leaf.svg" alt="" width="20" height="20"
+                          class="img-fluid animate-spin">Gallery</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="index.html#programs" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><img
+                          src="../assets/images/svgs/secondary-leaf.svg" alt="" width="20" height="20"
+                          class="img-fluid animate-spin">Programs</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="contact.html" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><img
+                          src="../assets/images/svgs/secondary-leaf.svg" alt="" width="20" height="20"
+                          class="img-fluid animate-spin">Contact</a>
+                    </li>
+                  </ul>
+                  <div class="hstack gap-3">
+                    <a href="contact.html"
+                      class="btn btn-outline-light fs-6 bg-white px-3 py-2 text-dark w-50 hstack justify-content-center">Join Us</a>
+                    <a href="index.html#get-involved"
+                      class="btn btn-dark text-white fs-6 bg-dark px-3 py-2 w-50 hstack justify-content-center">Get Involved</a>
+                  </div>
+                </div>
+                <div>
+                  <a class="text-dark" href="tel:0781675902">0781675902</a>
+                  <a class="fs-8 text-dark fw-bold" href="mailto:info@gazalanduox.org">info@gazalanduox.org</a>
+                </div>
+              </div>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!--  Page Wrapper -->
+  <div class="page-wrapper overflow-hidden">
+
+    <!--  Banner Section -->
+    <section class="banner-section banner-inner-section position-relative overflow-hidden d-flex align-items-end"
+      style="background-image: url(../assets/images/backgrounds/projects-banner.jpg);">
+      <div class="container">
+        <div class="d-flex flex-column gap-4 pb-5 pb-xl-10 position-relative z-1">
+          <div class="row align-items-center">
+            <div class="col-xl-4">
+              <div class="d-flex align-items-center gap-4" data-aos="fade-up" data-aos-delay="100"
+                data-aos-duration="1000">
+                <img src="../assets/images/svgs/primary-leaf.svg" alt="" class="img-fluid animate-spin">
+                <p class="mb-0 text-white fs-5 text-opacity-70">Our <span class="text-primary">programs and initiatives</span> bringing youth together online and offline.</p>
+              </div>
+            </div>
+          </div>
+          <div class="d-flex align-items-end gap-3" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+            <h1 class="mb-0 fs-16 text-white lh-1">Projects</h1>
+            <a href="javascript:void(0)" class="p-1 ps-7 bg-primary rounded-pill">
+              <span class="bg-white round-52 rounded-circle d-flex align-items-center justify-content-center">
+                <iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  Project Section -->
+    <section class="project py-5 py-lg-11 py-xl-12">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6 col-xl-4 mb-7">
+            <div class="portfolio d-flex flex-column gap-5" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">
+              <div class="portfolio-img project-card-img position-relative overflow-hidden">
+                <img src="../assets/images/projects/nsambya-babies-home/03.jpg" alt="Nsambya Babies Home" class="img-fluid w-100">
+                <div class="portfolio-overlay">
+                  <a href="projects-detail.html?project=nsambya-babies-home" aria-label="View Nsambya Babies Home"
+                    class="position-absolute top-50 start-50 translate-middle bg-primary round-64 rounded-circle hstack justify-content-center">
+                    <iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon>
+                  </a>
+                </div>
+              </div>
+              <div class="portfolio-details d-flex flex-column gap-3">
+                <div class="hstack gap-2"><span class="badge text-dark border">Charity</span></div>
+                <h3 class="mb-0 fs-6"><a href="projects-detail.html?project=nsambya-babies-home" class="text-dark link-hover">Nsambya Babies Home</a></h3>
+                <p class="mb-0">A visit to Nsambya Babies Home to spend time with the children, celebrate with them and deliver donated essentials.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 mb-7">
+            <div class="portfolio d-flex flex-column gap-5" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+              <div class="portfolio-img project-card-img position-relative overflow-hidden">
+                <img src="../assets/images/projects/katwe-kinyoro-charity/01.jpg" alt="Katwe Kinyoro Charity" class="img-fluid w-100">
+                <div class="portfolio-overlay">
+                  <a href="projects-detail.html?project=katwe-kinyoro-charity" aria-label="View Katwe Kinyoro Charity"
+                    class="position-absolute top-50 start-50 translate-middle bg-primary round-64 rounded-circle hstack justify-content-center">
+                    <iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon>
+                  </a>
+                </div>
+              </div>
+              <div class="portfolio-details d-flex flex-column gap-3">
+                <div class="hstack gap-2"><span class="badge text-dark border">Charity</span></div>
+                <h3 class="mb-0 fs-6"><a href="projects-detail.html?project=katwe-kinyoro-charity" class="text-dark link-hover">Katwe Kinyoro Charity</a></h3>
+                <p class="mb-0">A chess charity event in Katwe Kinyoro that combined friendly games with support for families in the community.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 mb-7">
+            <div class="portfolio d-flex flex-column gap-5" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1000">
+              <div class="portfolio-img project-card-img position-relative overflow-hidden">
+                <img src="../assets/images/projects/uox-league-2025/01.jpg" alt="Gazaland UOX League 2025" class="img-fluid w-100">
+                <div class="portfolio-overlay">
+                  <a href="projects-detail.html?project=uox-league-2025" aria-label="View Gazaland UOX League 2025"
+                    class="position-absolute top-50 start-50 translate-middle bg-primary round-64 rounded-circle hstack justify-content-center">
+                    <iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon>
+                  </a>
+                </div>
+              </div>
+              <div class="portfolio-details d-flex flex-column gap-3">
+                <div class="hstack gap-2"><span class="badge text-dark border">Sports</span></div>
+                <h3 class="mb-0 fs-6"><a href="projects-detail.html?project=uox-league-2025" class="text-dark link-hover">Gazaland UOX League 2025</a></h3>
+                <p class="mb-0">The first season of the Gazaland UOX League, turning online friendships into a grassroots football competition.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 mb-7">
+            <div class="portfolio d-flex flex-column gap-5" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">
+              <div class="portfolio-img project-card-img position-relative overflow-hidden">
+                <img src="../assets/images/projects/nakulabye-outreach/03.jpg" alt="Nakulabye Outreach" class="img-fluid w-100">
+                <div class="portfolio-overlay">
+                  <a href="projects-detail.html?project=nakulabye-outreach" aria-label="View Nakulabye Outreach"
+                    class="position-absolute top-50 start-50 translate-middle bg-primary round-64 rounded-circle hstack justify-content-center">
+                    <iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon>
+                  </a>
+                </div>
+              </div>
+              <div class="portfolio-details d-flex flex-column gap-3">
+                <div class="hstack gap-2"><span class="badge text-dark border">Community</span></div>
+                <h3 class="mb-0 fs-6"><a href="projects-detail.html?project=nakulabye-outreach" class="text-dark link-hover">Nakulabye Outreach</a></h3>
+                <p class="mb-0">A community sports outreach in Nakulabye with football, netball and activities for children and youth.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 mb-7">
+            <div class="portfolio d-flex flex-column gap-5" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+              <div class="portfolio-img project-card-img position-relative overflow-hidden">
+                <img src="../assets/images/projects/tweeps-vs-tiktokers/07.jpg" alt="Tweeps vs TikTokers" class="img-fluid w-100">
+                <div class="portfolio-overlay">
+                  <a href="projects-detail.html?project=tweeps-vs-tiktokers" aria-label="View Tweeps vs TikTokers"
+                    class="position-absolute top-50 start-50 translate-middle bg-primary round-64 rounded-circle hstack justify-content-center">
+                    <iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon>
+                  </a>
+                </div>
+              </div>
+              <div class="portfolio-details d-flex flex-column gap-3">
+                <div class="hstack gap-2"><span class="badge text-dark border">Sports</span></div>
+                <h3 class="mb-0 fs-6"><a href="projects-detail.html?project=tweeps-vs-tiktokers" class="text-dark link-hover">Tweeps vs TikTokers</a></h3>
+                <p class="mb-0">A celebrity football match between the X (Twitter) community and TikTok creators, played in front of a packed crowd.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 mb-7">
+            <div class="portfolio d-flex flex-column gap-5" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1000">
+              <div class="portfolio-img project-card-img position-relative overflow-hidden">
+                <img src="../assets/images/projects/mental-health-seminar/06.jpg" alt="Mental Health Awareness Seminar" class="img-fluid w-100">
+                <div class="portfolio-overlay">
+                  <a href="projects-detail.html?project=mental-health-seminar" aria-label="View Mental Health Awareness Seminar"
+                    class="position-absolute top-50 start-50 translate-middle bg-primary round-64 rounded-circle hstack justify-content-center">
+                    <iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon>
+                  </a>
+                </div>
+              </div>
+              <div class="portfolio-details d-flex flex-column gap-3">
+                <div class="hstack gap-2"><span class="badge text-dark border">Mental Health</span></div>
+                <h3 class="mb-0 fs-6"><a href="projects-detail.html?project=mental-health-seminar" class="text-dark link-hover">Mental Health Awareness Seminar</a></h3>
+                <p class="mb-0">An open seminar on youth mental health under the theme &quot;Scroll less, connect more, live fully&quot;.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 mb-7">
+            <div class="portfolio d-flex flex-column gap-5" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">
+              <div class="portfolio-img project-card-img position-relative overflow-hidden">
+                <img src="../assets/images/projects/uox-league-2026/02.jpg" alt="Gazaland UOX League 2026" class="img-fluid w-100">
+                <div class="portfolio-overlay">
+                  <a href="projects-detail.html?project=uox-league-2026" aria-label="View Gazaland UOX League 2026"
+                    class="position-absolute top-50 start-50 translate-middle bg-primary round-64 rounded-circle hstack justify-content-center">
+                    <iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon>
+                  </a>
+                </div>
+              </div>
+              <div class="portfolio-details d-flex flex-column gap-3">
+                <div class="hstack gap-2"><span class="badge text-dark border">Sports</span></div>
+                <h3 class="mb-0 fs-6"><a href="projects-detail.html?project=uox-league-2026" class="text-dark link-hover">Gazaland UOX League 2026</a></h3>
+                <p class="mb-0">Season 2 of the Gazaland UOX League: 16 teams, more than 300 youth and four months of football and community.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 mb-7">
+            <div class="portfolio d-flex flex-column gap-5" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+              <div class="portfolio-img project-card-img position-relative overflow-hidden">
+                <img src="../assets/images/projects/smagosa/04.jpg" alt="Smagosa" class="img-fluid w-100">
+                <div class="portfolio-overlay">
+                  <a href="projects-detail.html?project=smagosa" aria-label="View Smagosa"
+                    class="position-absolute top-50 start-50 translate-middle bg-primary round-64 rounded-circle hstack justify-content-center">
+                    <iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon>
+                  </a>
+                </div>
+              </div>
+              <div class="portfolio-details d-flex flex-column gap-3">
+                <div class="hstack gap-2"><span class="badge text-dark border">Sports</span></div>
+                <h3 class="mb-0 fs-6"><a href="projects-detail.html?project=smagosa" class="text-dark link-hover">Smagosa</a></h3>
+                <p class="mb-0">A football match day with Smagosa, bringing two communities together on the pitch.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 mb-7">
+            <div class="portfolio d-flex flex-column gap-5" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1000">
+              <div class="portfolio-img project-card-img position-relative overflow-hidden">
+                <img src="../assets/images/projects/ubuntu-sunday-community/04.jpg" alt="Ubuntu Sunday Community" class="img-fluid w-100">
+                <div class="portfolio-overlay">
+                  <a href="projects-detail.html?project=ubuntu-sunday-community" aria-label="View Ubuntu Sunday Community"
+                    class="position-absolute top-50 start-50 translate-middle bg-primary round-64 rounded-circle hstack justify-content-center">
+                    <iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon>
+                  </a>
+                </div>
+              </div>
+              <div class="portfolio-details d-flex flex-column gap-3">
+                <div class="hstack gap-2"><span class="badge text-dark border">Community</span></div>
+                <h3 class="mb-0 fs-6"><a href="projects-detail.html?project=ubuntu-sunday-community" class="text-dark link-hover">Ubuntu Sunday Community</a></h3>
+                <p class="mb-0">Ubuntu Sunday: a relaxed community gathering for conversation, connection and togetherness.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 mb-7">
+            <div class="portfolio d-flex flex-column gap-5" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">
+              <div class="portfolio-img project-card-img position-relative overflow-hidden">
+                <img src="../assets/images/projects/breast-cancer-gala/03.jpg" alt="Breast Cancer Gala" class="img-fluid w-100">
+                <div class="portfolio-overlay">
+                  <a href="projects-detail.html?project=breast-cancer-gala" aria-label="View Breast Cancer Gala"
+                    class="position-absolute top-50 start-50 translate-middle bg-primary round-64 rounded-circle hstack justify-content-center">
+                    <iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon>
+                  </a>
+                </div>
+              </div>
+              <div class="portfolio-details d-flex flex-column gap-3">
+                <div class="hstack gap-2"><span class="badge text-dark border">Health Awareness</span></div>
+                <h3 class="mb-0 fs-6"><a href="projects-detail.html?project=breast-cancer-gala" class="text-dark link-hover">Breast Cancer Gala</a></h3>
+                <p class="mb-0">A women&#x27;s football gala raising awareness about breast cancer and the importance of early screening.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 mb-7">
+            <div class="portfolio d-flex flex-column gap-5" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+              <div class="portfolio-img project-card-img position-relative overflow-hidden">
+                <img src="../assets/images/projects/interbuddy-groups-gala-2026/08.jpg" alt="Interbuddy Groups Gala 2026" class="img-fluid w-100">
+                <div class="portfolio-overlay">
+                  <a href="projects-detail.html?project=interbuddy-groups-gala-2026" aria-label="View Interbuddy Groups Gala 2026"
+                    class="position-absolute top-50 start-50 translate-middle bg-primary round-64 rounded-circle hstack justify-content-center">
+                    <iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon>
+                  </a>
+                </div>
+              </div>
+              <div class="portfolio-details d-flex flex-column gap-3">
+                <div class="hstack gap-2"><span class="badge text-dark border">Competition</span></div>
+                <h3 class="mb-0 fs-6"><a href="projects-detail.html?project=interbuddy-groups-gala-2026" class="text-dark link-hover">Interbuddy Groups Gala 2026</a></h3>
+                <p class="mb-0">The 2026 Interbuddy Groups Gala, where Gazaland buddy groups competed against each other on the pitch.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 mb-7">
+            <div class="portfolio d-flex flex-column gap-5" data-aos="fade-up" data-aos-delay="300" data-aos-duration="1000">
+              <div class="portfolio-img project-card-img position-relative overflow-hidden">
+                <img src="../assets/images/projects/gazaland-vs-medics/02.jpg" alt="Gazaland vs Medics" class="img-fluid w-100">
+                <div class="portfolio-overlay">
+                  <a href="projects-detail.html?project=gazaland-vs-medics" aria-label="View Gazaland vs Medics"
+                    class="position-absolute top-50 start-50 translate-middle bg-primary round-64 rounded-circle hstack justify-content-center">
+                    <iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon>
+                  </a>
+                </div>
+              </div>
+              <div class="portfolio-details d-flex flex-column gap-3">
+                <div class="hstack gap-2"><span class="badge text-dark border">Sports</span></div>
+                <h3 class="mb-0 fs-6"><a href="projects-detail.html?project=gazaland-vs-medics" class="text-dark link-hover">Gazaland vs Medics</a></h3>
+                <p class="mb-0">A friendly football match between Gazaland UOX and a team of medics.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-xl-4 mb-7">
+            <div class="portfolio d-flex flex-column gap-5" data-aos="fade-up" data-aos-delay="100" data-aos-duration="1000">
+              <div class="portfolio-img project-card-img position-relative overflow-hidden">
+                <img src="../assets/images/projects/aerobics/03.jpg" alt="Aerobics" class="img-fluid w-100">
+                <div class="portfolio-overlay">
+                  <a href="projects-detail.html?project=aerobics" aria-label="View Aerobics"
+                    class="position-absolute top-50 start-50 translate-middle bg-primary round-64 rounded-circle hstack justify-content-center">
+                    <iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon>
+                  </a>
+                </div>
+              </div>
+              <div class="portfolio-details d-flex flex-column gap-3">
+                <div class="hstack gap-2"><span class="badge text-dark border">Wellness</span></div>
+                <h3 class="mb-0 fs-6"><a href="projects-detail.html?project=aerobics" class="text-dark link-hover">Aerobics</a></h3>
+                <p class="mb-0">A community aerobics session promoting fitness, fun and healthy lifestyles.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer class="footer site-footer">
+    <!-- Social links marked data-todo="add link" still need the real page URL -->
+    <div class="container position-relative">
+      <div class="footer-cta">
+        <div>
+          <h3 class="mb-2 text-white">Be part of the community</h3>
+          <p class="mb-0">Volunteer, partner with us or join our programs and help every youth find a home online and offline.</p>
+        </div>
+        <a href="contact.html" class="btn"><span class="btn-text">Get Involved</span>
+          <iconify-icon icon="lucide:arrow-up-right" class="btn-icon bg-white text-dark round-52 rounded-circle hstack justify-content-center fs-7 shadow-sm"></iconify-icon></a>
+      </div>
+      <div class="row footer-main">
+        <div class="col-lg-4 mb-8 mb-lg-0">
+          <a href="index.html" class="footer-logo"><img src="../assets/images/logos/gazaland-logo.png" alt="Gazaland UOX"></a>
+          <p class="footer-about">A youth-led organisation using sports, leadership, mental health awareness and charity to create a home for every youth, online and offline.</p>
+          <div class="footer-socials">
+              <a href="https://x.com/gazalanduox" class="footer-social" aria-label="Gazaland UOX on X (Twitter)" target="_blank" rel="noopener"><iconify-icon icon="ri:twitter-x-fill"></iconify-icon></a>
+              <a href="#" class="footer-social" aria-label="Gazaland UOX on Facebook" data-todo="add link"><iconify-icon icon="ri:facebook-fill"></iconify-icon></a>
+              <a href="#" class="footer-social" aria-label="Gazaland UOX on Instagram" data-todo="add link"><iconify-icon icon="ri:instagram-line"></iconify-icon></a>
+              <a href="#" class="footer-social" aria-label="Gazaland UOX on TikTok" data-todo="add link"><iconify-icon icon="ri:tiktok-fill"></iconify-icon></a>
+              <a href="#" class="footer-social" aria-label="Gazaland UOX on LinkedIn" data-todo="add link"><iconify-icon icon="ri:linkedin-fill"></iconify-icon></a>
+              <a href="#" class="footer-social" aria-label="Gazaland UOX on YouTube" data-todo="add link"><iconify-icon icon="ri:youtube-fill"></iconify-icon></a>
+              <a href="https://wa.me/256781675902" class="footer-social" aria-label="Gazaland UOX on WhatsApp" target="_blank" rel="noopener"><iconify-icon icon="ri:whatsapp-line"></iconify-icon></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2 offset-lg-1 mb-8 mb-lg-0">
+          <h6 class="footer-title">Quick Links</h6>
+          <ul class="footer-links list-unstyled mb-0">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="buddy-groups.html">Buddy Groups</a></li>
+            <li><a href="blog.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2 mb-8 mb-lg-0">
+          <h6 class="footer-title">Our Pillars</h6>
+          <ul class="footer-links list-unstyled mb-0">
+            <li><a href="index.html#programs">Sports</a></li>
+            <li><a href="index.html#programs">Leadership</a></li>
+            <li><a href="index.html#programs">Mental Health</a></li>
+            <li><a href="index.html#programs">Charity</a></li>
+            <li><a href="index.html#get-involved">Get Involved</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-lg-3">
+          <h6 class="footer-title">Contact Us</h6>
+          <ul class="footer-contact list-unstyled mb-0">
+            <li><iconify-icon icon="lucide:map-pin"></iconify-icon><span>Kampala, Uganda</span></li>
+            <li><iconify-icon icon="lucide:mail"></iconify-icon><a href="mailto:info@gazalanduox.org">info@gazalanduox.org</a></li>
+            <li><iconify-icon icon="lucide:phone"></iconify-icon><a href="tel:+256781675902">+256 781 675 902</a></li>
+            <li><iconify-icon icon="lucide:globe"></iconify-icon><a href="https://gazalanduox.org" target="_blank" rel="noopener">gazalanduox.org</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span class="js-year">2026</span> Gazaland UOX. All rights reserved.</p>
+        <ul class="list-unstyled mb-0 d-flex flex-wrap gap-4">
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.js-year').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script>
+  </footer>
+
+  <div class="get-template hstack gap-2">
+    
+    <button class="btn bg-primary p-2 round-52 rounded-circle hstack justify-content-center flex-shrink-0"
+      id="scrollToTopBtn">
+      <iconify-icon icon="lucide:arrow-up" class="fs-7 text-dark"></iconify-icon>
+    </button>
+  </div>
+
+
+  <script src="../assets/libs/jquery/dist/jquery.min.js"></script>
+  <script src="../assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/libs/owl.carousel/dist/owl.carousel.min.js"></script>
+  <script src="../assets/libs/aos-master/dist/aos.js"></script>
+  <script src="../assets/js/custom.js"></script>
+  <script src="../assets/js/theme-toggle.js"></script>
+  <!-- solar icons -->
+  <script src="https://cdn.jsdelivr.net/npm/iconify-icon@1.0.8/dist/iconify-icon.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <script>
+    (function () {
+      const theme = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-bs-theme', theme);
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms and Conditions – Gazaland UOX | A Home for Every Youth Online</title>
+  <meta name="description" content="Read the terms and conditions for using the Gazaland UOX platform and participating in our youth programs.">
+  <link rel="shortcut icon" type="image/png" href="../assets/images/logos/gazaland-logo.png" />
+  <link rel="stylesheet" href="../assets/libs/owl.carousel/dist/assets/owl.carousel.min.css">
+  <link rel="stylesheet" href="../assets/libs/aos-master/dist/aos.css">
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="stylesheet" href="../assets/css/gazaland-theme.css" />
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header border-4 border-primary border-top position-fixed start-0 top-0 w-100">
+    <div class="container">
+      <div class="header-wrapper d-flex align-items-center justify-content-between">
+        <div class="logo">
+          <a href="index.html">
+            <img src="../assets/images/logos/gazaland-logo.png" alt="Gazaland UOX" class="img-fluid" style="max-height:55px;">
+          </a>
+        </div>
+
+        <!-- Desktop Navigation: Inline Flex -->
+        <nav class="d-none d-lg-flex align-items-center">
+          <ul class="header-nav list-unstyled mb-0">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about-us.html" class="nav-link">About</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="buddy-groups.html" class="nav-link">Buddy Groups</a></li>
+            <li><a href="blog.html" class="nav-link">Gallery</a></li>
+            <li><a href="index.html#programs" class="nav-link">Programs</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Desktop Buttons -->
+        <div class="d-none d-lg-flex align-items-center gap-3">
+          <button id="theme-toggle" class="btn btn-secondary round-45 p-2 d-flex align-items-center justify-content-center border-0" type="button" aria-label="Toggle theme">
+            <iconify-icon id="theme-toggle-icon" icon="solar:sun-2-line-duotone" class="fs-7 text-dark"></iconify-icon>
+          </button>
+          <a href="contact.html" class="btn btn-outline-light border-dark text-dark fs-5 px-4 py-2 hover-white">Join Us</a>
+          <a href="index.html#get-involved" class="btn btn-primary fs-5 px-4 py-2 text-white">Get Involved</a>
+        </div>
+
+        <!-- Mobile Toggler & Dropdown Sidebar -->
+        <div class="d-lg-none d-flex align-items-center gap-2">
+          <button id="theme-toggle-mobile" class="btn btn-secondary round-45 p-2 d-flex align-items-center justify-content-center border-0" type="button" aria-label="Toggle theme">
+            <iconify-icon id="theme-toggle-icon-mobile" icon="solar:sun-2-line-duotone" class="fs-7 text-dark"></iconify-icon>
+          </button>
+          <div class="btn-group">
+            <button
+              class="btn btn-secondary toggle-menu round-45 p-2 d-flex align-items-center justify-content-center bg-white rounded-circle"
+              type="button" data-bs-toggle="dropdown" data-bs-auto-close="true" aria-expanded="false">
+              <iconify-icon icon="solar:hamburger-menu-line-duotone" class="menu-icon fs-8 text-dark"></iconify-icon>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end p-4">
+              <div class="d-flex flex-column gap-6">
+                <div class="hstack justify-content-between border-bottom pb-6">
+                  <p class="mb-0 fs-5 text-dark">Menu</p>
+                  <button type="button" class="btn-close opacity-75" aria-label="Close"></button>
+                </div>
+                <div class="d-flex flex-column gap-3">
+                  <ul class="header-menu list-unstyled mb-0 d-flex flex-column gap-2">
+                    <li class="header-item">
+                      <a href="index.html" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><img
+                          src="../assets/images/svgs/secondary-leaf.svg" alt="" width="20" height="20"
+                          class="img-fluid animate-spin">Home</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="about-us.html" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><img
+                          src="../assets/images/svgs/secondary-leaf.svg" alt="" width="20" height="20"
+                          class="img-fluid animate-spin">About</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="projects.html" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><img
+                          src="../assets/images/svgs/secondary-leaf.svg" alt="" width="20" height="20"
+                          class="img-fluid animate-spin">Projects</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="buddy-groups.html" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><img
+                          src="../assets/images/svgs/secondary-leaf.svg" alt="" width="20" height="20"
+                          class="img-fluid animate-spin">Buddy Groups</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="blog.html" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><img
+                          src="../assets/images/svgs/secondary-leaf.svg" alt="" width="20" height="20"
+                          class="img-fluid animate-spin">Gallery</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="index.html#programs" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><img
+                          src="../assets/images/svgs/secondary-leaf.svg" alt="" width="20" height="20"
+                          class="img-fluid animate-spin">Programs</a>
+                    </li>
+                    <li class="header-item">
+                      <a href="contact.html" class="header-link hstack gap-2 fs-7 fw-bold text-dark"><img
+                          src="../assets/images/svgs/secondary-leaf.svg" alt="" width="20" height="20"
+                          class="img-fluid animate-spin">Contact</a>
+                    </li>
+                  </ul>
+                  <div class="hstack gap-3">
+                    <a href="contact.html"
+                      class="btn btn-outline-light fs-6 bg-white px-3 py-2 text-dark w-50 hstack justify-content-center">Join Us</a>
+                    <a href="index.html#get-involved"
+                      class="btn btn-dark text-white fs-6 bg-dark px-3 py-2 w-50 hstack justify-content-center">Get Involved</a>
+                  </div>
+                </div>
+                <div>
+                  <a class="text-dark" href="tel:0781675902">0781675902</a>
+                  <a class="fs-8 text-dark fw-bold" href="mailto:info@gazalanduox.org">info@gazalanduox.org</a>
+                </div>
+              </div>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!--  Page Wrapper -->
+  <div class="page-wrapper overflow-hidden">
+
+    <!--  Banner Section -->
+    <section class="banner-section banner-inner-section position-relative overflow-hidden d-flex align-items-end"
+      style="background-image: url(../assets/images/backgrounds/privacy-policy-banner.jpg);">
+      <div class="container">
+        <div class="d-flex flex-column gap-4 pb-5 pb-xl-10 position-relative z-1">
+          <div class="row align-items-center">
+            <div class="col-xl-4">
+              <div class="d-flex align-items-center gap-4" data-aos="fade-up" data-aos-delay="100"
+                data-aos-duration="1000">
+                <img src="../assets/images/svgs/primary-leaf.svg" alt="" class="img-fluid animate-spin">
+                <p class="mb-0 text-white fs-5 text-opacity-70">Understand the <span class="text-primary">Rules &
+                    Guidelines</span>Before Using Our Services</p>
+              </div>
+            </div>
+          </div>
+          <div class="d-flex align-items-end gap-3" data-aos="fade-up" data-aos-delay="200" data-aos-duration="1000">
+            <h1 class="mb-0 fs-15 text-white lh-1">Terms & Conditions</h1>
+            <a href="javascript:void(0)" class="p-1 ps-7 bg-primary rounded-pill">
+              <span class="bg-white round-52 rounded-circle d-flex align-items-center justify-content-center">
+                <iconify-icon icon="lucide:arrow-up-right" class="fs-8 text-dark"></iconify-icon>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  Terms & Conditions Section -->
+    <section class="terms-conditions py-5 py-lg-11">
+      <div class="container">
+        <p class="fs-5 text-dark fw-medium">This Bootstrap Admin Templates Terms of Service <span
+            class="fw-bold">(“Agreement”)</span> is entered into by
+          and between Bootstrap Admin Templates <span class="fw-bold">(“Bootstrap Admin Templates”)</span> and the
+          entity or person placing an order for or
+          accessing the Services <span class="fw-bold">(“Customer”)</span>. This Agreement consists of the terms and
+          conditions set forth below and
+          any Order Form. The <span class="fw-bold">“Effective Date”</span> of this Agreement is the date which is the
+          earlier of (a) Customer’s
+          initial access to the Services through any online provisioning, registration or order process or (b) the
+          Effective Date of the first Order Form. This Agreement will govern Customer’s initial purchase on the
+          Effective Date as well as any future purchases made by Customer that reference this Agreement.
+          Bootstrap Admin Templates may modify this Agreement from time to time as permitted in Section 13.4
+          (Amendment).
+        </p>
+        <p class="fs-5 text-dark fw-medium">Capitalized terms shall have the meanings set forth in Section 1, or in the
+          section where they are first used
+        </p>
+        <h4 class="my-4">1. Definitions</h4>
+        <p class="fs-5 text-dark fw-medium"><span class="fw-bold">1.1 “Authorized Devices”</span> means those mobile,
+          desktop, or other devices with which the Services can be accessed and used.</p>
+        <p class="fs-5 text-dark fw-medium"><span class="fw-bold">1.2 “Content”</span> means code, content, fonts,
+          graphics, designs, documents, or materials created using the Services by Customer and its Users or imported
+          into the Services by Customer and its Users.</p>
+        <p class="fs-5 text-dark fw-medium"><span class="fw-bold">1.3 “Documentation”</span> means the technical
+          materials made available by Bootstrap Admin Templates to Customer and/or its Users in hard copy or electronic
+          form
+          describing the use and operation of the Services.</p>
+        <p class="fs-5 text-dark fw-medium"><span class="fw-bold">1.4 “Services”</span> Bootstrap Admin Templates
+          proprietary
+          web-based products and services, along with downloadable desktop and mobile apps. Each Order Form will
+          identify details of Customer’s Services subscription.</p>
+        <p class="fs-5 text-dark fw-medium"><span class="fw-bold">1.5 “Order Form”</span> means a document signed by
+          both Parties identifying the Enterprise Services to be made available by Bootstrap Admin Templates pursuant to
+          this
+          Agreement.</p>
+        <p class="fs-5 text-dark fw-medium"><span class="fw-bold">1.6 “Packages”or“Components”</span> means add-on
+          modules made available within the Services. Packages and Components may be created by Bootstrap Admin
+          Templates,
+          Customer or other third parties. Packages and Components created by Bootstrap Admin Templates are supported as
+          part
+          of the Services. Bootstrap Admin Templates will use reasonable efforts to support Customer’s use of Packages
+          and
+          Components created by third parties but disclaims all warranties as to such Packages and Components.</p>
+        <p class="fs-5 text-dark fw-medium"><span class="fw-bold">1.7 “User”</span> means an employee, contractor or
+          other individual associated with Customer who has been provisioned by Customer with access to the Services.
+        </p>
+        <p class="fs-5 text-dark fw-medium"><span class="fw-bold">1.8 “Services”</span> means Bootstrap Admin Templates
+          product, web design software, tools, along with downloadable desktop and mobile apps. Each Order Form will
+          identify details of Customer’s subscription to the Services.</p>
+
+
+        <h4 class="my-4">2. License and use rights</h4>
+        <p class="fs-5 text-dark fw-medium"><span class="fw-bold">2.1 Services </span> Gazaland UOX hereby
+          grants
+          Customer a non-exclusive, non-transferable license during the Term (as defined in Section 12) to: (a) use the
+          Services and to download and install desktop or mobile applications as applicable on the number and type of
+          Authorized Devices solely for Customer’s internal business purposes in accordance with the Documentation,
+          and/or (b) use our SaaS product, hosted systems, design software, tools, and build websites under the
+          gazalanduox.org domain.. The Services are delivered electronically.</p>
+        <p class="fs-5 text-dark fw-medium"><span class="fw-bold">2.2 Provisioning the Services</span>
+          Gazaland UOX will provide to Customer the necessary passwords, security protocols, policies,
+          network
+          links or connections (“Access Protocols”) to allow Customer and its Users to access the Services as described
+          herein; no other access to the website or servers from which the Services are delivered is permitted. Customer
+          will provision its Users to access and use the features and functions of the Services through the Access
+          Protocols. Customer may select one or more Users to act as administrators and control, manage and use the
+          Services on Customer’s behalf. Customer shall be responsible for all acts and omissions of its Users</p>
+      </div>
+    </section>
+
+  </div>
+
+  <footer class="footer site-footer">
+    <!-- Social links marked data-todo="add link" still need the real page URL -->
+    <div class="container position-relative">
+      <div class="footer-cta">
+        <div>
+          <h3 class="mb-2 text-white">Be part of the community</h3>
+          <p class="mb-0">Volunteer, partner with us or join our programs and help every youth find a home online and offline.</p>
+        </div>
+        <a href="contact.html" class="btn"><span class="btn-text">Get Involved</span>
+          <iconify-icon icon="lucide:arrow-up-right" class="btn-icon bg-white text-dark round-52 rounded-circle hstack justify-content-center fs-7 shadow-sm"></iconify-icon></a>
+      </div>
+      <div class="row footer-main">
+        <div class="col-lg-4 mb-8 mb-lg-0">
+          <a href="index.html" class="footer-logo"><img src="../assets/images/logos/gazaland-logo.png" alt="Gazaland UOX"></a>
+          <p class="footer-about">A youth-led organisation using sports, leadership, mental health awareness and charity to create a home for every youth, online and offline.</p>
+          <div class="footer-socials">
+              <a href="https://x.com/gazalanduox" class="footer-social" aria-label="Gazaland UOX on X (Twitter)" target="_blank" rel="noopener"><iconify-icon icon="ri:twitter-x-fill"></iconify-icon></a>
+              <a href="#" class="footer-social" aria-label="Gazaland UOX on Facebook" data-todo="add link"><iconify-icon icon="ri:facebook-fill"></iconify-icon></a>
+              <a href="#" class="footer-social" aria-label="Gazaland UOX on Instagram" data-todo="add link"><iconify-icon icon="ri:instagram-line"></iconify-icon></a>
+              <a href="#" class="footer-social" aria-label="Gazaland UOX on TikTok" data-todo="add link"><iconify-icon icon="ri:tiktok-fill"></iconify-icon></a>
+              <a href="#" class="footer-social" aria-label="Gazaland UOX on LinkedIn" data-todo="add link"><iconify-icon icon="ri:linkedin-fill"></iconify-icon></a>
+              <a href="#" class="footer-social" aria-label="Gazaland UOX on YouTube" data-todo="add link"><iconify-icon icon="ri:youtube-fill"></iconify-icon></a>
+              <a href="https://wa.me/256781675902" class="footer-social" aria-label="Gazaland UOX on WhatsApp" target="_blank" rel="noopener"><iconify-icon icon="ri:whatsapp-line"></iconify-icon></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2 offset-lg-1 mb-8 mb-lg-0">
+          <h6 class="footer-title">Quick Links</h6>
+          <ul class="footer-links list-unstyled mb-0">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="buddy-groups.html">Buddy Groups</a></li>
+            <li><a href="blog.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2 mb-8 mb-lg-0">
+          <h6 class="footer-title">Our Pillars</h6>
+          <ul class="footer-links list-unstyled mb-0">
+            <li><a href="index.html#programs">Sports</a></li>
+            <li><a href="index.html#programs">Leadership</a></li>
+            <li><a href="index.html#programs">Mental Health</a></li>
+            <li><a href="index.html#programs">Charity</a></li>
+            <li><a href="index.html#get-involved">Get Involved</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-lg-3">
+          <h6 class="footer-title">Contact Us</h6>
+          <ul class="footer-contact list-unstyled mb-0">
+            <li><iconify-icon icon="lucide:map-pin"></iconify-icon><span>Kampala, Uganda</span></li>
+            <li><iconify-icon icon="lucide:mail"></iconify-icon><a href="mailto:info@gazalanduox.org">info@gazalanduox.org</a></li>
+            <li><iconify-icon icon="lucide:phone"></iconify-icon><a href="tel:+256781675902">+256 781 675 902</a></li>
+            <li><iconify-icon icon="lucide:globe"></iconify-icon><a href="https://gazalanduox.org" target="_blank" rel="noopener">gazalanduox.org</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span class="js-year">2026</span> Gazaland UOX. All rights reserved.</p>
+        <ul class="list-unstyled mb-0 d-flex flex-wrap gap-4">
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <script>document.querySelectorAll('.js-year').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script>
+  </footer>
+
+  <div class="get-template hstack gap-2">
+    <button class="btn bg-primary p-2 round-52 rounded-circle hstack justify-content-center flex-shrink-0"
+      id="scrollToTopBtn">
+      <iconify-icon icon="lucide:arrow-up" class="fs-7 text-dark"></iconify-icon>
+    </button>
+  </div>
+
+
+  <script src="../assets/libs/jquery/dist/jquery.min.js"></script>
+  <script src="../assets/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/libs/owl.carousel/dist/owl.carousel.min.js"></script>
+  <script src="../assets/libs/aos-master/dist/aos.js"></script>
+  <script src="../assets/js/custom.js"></script>
+  <script src="../assets/js/theme-toggle.js"></script>
+  <!-- solar icons -->
+  <script src="https://cdn.jsdelivr.net/npm/iconify-icon@1.0.8/dist/iconify-icon.min.js"></script>
+</body>
+
+</html>

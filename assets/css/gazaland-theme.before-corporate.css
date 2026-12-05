@@ -1,0 +1,619 @@
+/*
+ * Gazaland UOX – Brand Theme Override
+ * Logo Colors:
+ *   Primary Red  : #C0161A  (rgb 192, 22, 26)
+ *   Jet Black    : #1A1A1A
+ *   Off-White    : #FFFFFF / #F5F5F5
+ * Replaces the original dark-green / lime-green palette.
+ */
+
+/* ============================================================
+   1. ROOT VARIABLES – Override Bootstrap + Custom vars
+   ============================================================ */
+:root,
+[data-bs-theme=light] {
+  /* Brand colours */
+  --bs-primary:             #C0161A;
+  --bs-primary-rgb:         192, 22, 26;
+  --bs-primary-hover:       #9e1114;
+  --bs-primary-light:       rgba(192, 22, 26, 0.12);
+
+  --bs-dark:                #1A1A1A;
+  --bs-dark-rgb:            26, 26, 26;
+  --bs-secondary:           #2B2B2B;
+  --bs-secondary-rgb:       43, 43, 43;
+
+  /* Subtle tints derived from brand red */
+  --bs-primary-text-emphasis:   #7a0d10;
+  --bs-primary-bg-subtle:       #fdeaea;
+  --bs-primary-border-subtle:   #f5b3b5;
+  --bs-focus-ring-color:        rgba(192, 22, 26, 0.25);
+
+  /* Links */
+  --bs-link-color:          #C0161A;
+  --bs-link-color-rgb:      192, 22, 26;
+  --bs-link-hover-color:    #9e1114;
+  --bs-link-hover-color-rgb: 158, 17, 20;
+
+  /* Heading & body */
+  --bs-heading-color:       #1A1A1A;
+
+  /* Gray scale adjustments to work with dark brand */
+  --bs-gray-100:            rgba(26, 26, 26, 0.08);
+  --bs-gray-200:            #F5F5F5;
+  --bs-gray-300:            rgba(26, 26, 26, 0.4);
+  --bs-gray-400:            rgba(26, 26, 26, 0.6);
+  --bs-gray-500:            #2B2B2B;
+
+  --bs-light-gray:          #F5F5F5;
+  --bs-body-color:          rgba(26, 26, 26, 0.72);
+  --bs-body-color-rgb:      26, 26, 26;
+
+  /* Border colours */
+  --bs-border-color:        rgba(26, 26, 26, 0.12);
+
+  /* Sections */
+  --bg-light-gray:          #F5F5F5;
+}
+
+/* ============================================================
+   2. BACKGROUND COLOUR UTILITIES
+   ============================================================ */
+.bg-primary,
+.bg-primary.marquee {
+  background-color: #C0161A !important;
+}
+
+/* Dark section retains near-black */
+.bg-dark {
+  background-color: #1A1A1A !important;
+}
+
+/* Light-gray sections */
+.bg-light-gray {
+  background-color: #F5F5F5 !important;
+}
+
+/* ============================================================
+   3. TEXT COLOUR UTILITIES
+   ============================================================ */
+.text-primary {
+  color: #C0161A !important;
+}
+
+/* ============================================================
+   4. BUTTONS
+   ============================================================ */
+/* Primary button: crimson bg, white text */
+.btn {
+  background-color: #C0161A;
+  color: #ffffff;
+  border-color: #C0161A;
+  transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.18s ease;
+}
+.btn:hover,
+.btn:focus {
+  background-color: #9e1114;
+  border-color: #9e1114;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Outline variant (used in hero / navbar) */
+.btn-outline-light {
+  background-color: #ffffff;
+  border-color: rgba(26, 26, 26, 0.2);
+  color: #1A1A1A;
+}
+.btn-outline-light:hover {
+  background-color: #f5f5f5;
+  color: #1A1A1A;
+}
+
+/* Dark button */
+.btn-dark {
+  background-color: #1A1A1A !important;
+  border-color: #1A1A1A !important;
+  color: #ffffff !important;
+}
+.btn-dark:hover {
+  background-color: #333333 !important;
+  border-color: #333333 !important;
+}
+
+/* ============================================================
+   5. NAVIGATION HEADER
+   ============================================================ */
+.header {
+  border-bottom: 1px solid rgba(26, 26, 26, 0.08);
+}
+
+/* Active / hover links */
+.header-link:hover,
+.header-link.active,
+.nav-link.active {
+  color: #C0161A !important;
+}
+
+/* Mobile drawer links */
+.header-item .header-link:hover {
+  color: #C0161A !important;
+}
+
+/* ============================================================
+   6. HERO SECTION
+   ============================================================ */
+/* The large hero background should be jet-black with a subtle red overlay */
+.hero {
+  background-color: #1A1A1A !important;
+}
+
+/* Animated spinning leaf – recolor to red */
+.animate-spin,
+.primary-leaf,
+img[src*="primary-leaf"] {
+  filter: hue-rotate(0deg) saturate(2) brightness(0.9);
+}
+
+/* Set dimensions for primary-leaf to make it small */
+img[src*="primary-leaf"] {
+  width: 32px !important;
+  height: 32px !important;
+  flex-shrink: 0;
+}
+
+
+/* ============================================================
+   7. SECTION BADGES & ACCENTS
+   ============================================================ */
+/* Step-number circles (01, 02 …) */
+.round-36.bg-primary,
+.bg-primary.hstack {
+  background-color: #C0161A !important;
+  color: #ffffff !important;
+}
+
+/* Badge variants */
+.badge.text-dark.bg-white {
+  background-color: #ffffff !important;
+  color: #1A1A1A !important;
+}
+
+.badge.text-bg-dark {
+  background-color: #1A1A1A !important;
+  color: #ffffff !important;
+}
+
+/* ============================================================
+   8. CARDS & TESTIMONIAL BLOCKS
+   ============================================================ */
+/* Primary-colored testimonial card */
+.card.bg-primary {
+  background-color: #C0161A !important;
+  color: #ffffff;
+}
+
+/* Small check-mark circles */
+.round-32.bg-primary,
+.round-32.rounded-circle.bg-primary {
+  background-color: #C0161A !important;
+}
+
+/* ============================================================
+   9. ACCORDION (FAQ)
+   ============================================================ */
+.accordion-button:not(.collapsed) {
+  color: #C0161A;
+  background-color: rgba(192, 22, 26, 0.06);
+  box-shadow: inset 0 -1px 0 rgba(192, 22, 26, 0.15);
+}
+
+.accordion-button:focus {
+  box-shadow: 0 0 0 0.2rem rgba(192, 22, 26, 0.2);
+}
+
+/* ============================================================
+   10. LINKS – GENERAL
+   ============================================================ */
+a {
+  color: #1A1A1A;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #C0161A;
+}
+
+.link-hover:hover {
+  color: #C0161A !important;
+}
+
+/* ============================================================
+   11. MARQUEE STRIP (scrolling programs list)
+   ============================================================ */
+.marquee.bg-primary,
+.marquee[class*="bg-primary"] {
+  background-color: #C0161A !important;
+}
+
+/* ============================================================
+   12. ICONIFY ICONS – PRIMARY COLOR
+   ============================================================ */
+iconify-icon.text-primary {
+  color: #C0161A !important;
+}
+
+/* ============================================================
+   13. FORM INPUTS – FOCUS STATE
+   ============================================================ */
+.form-control:focus {
+  border-color: #C0161A;
+  box-shadow: 0 0 0 0.2rem rgba(192, 22, 26, 0.18);
+}
+
+/* ============================================================
+   14. COUNTER NUMBERS (stat section)
+   ============================================================ */
+.count {
+  color: inherit;
+}
+
+/* ============================================================
+   15. MEET TEAM HOVER OVERLAY
+   ============================================================ */
+.meet-team:hover .meet-team-overlay,
+.meet-team-overlay {
+  background-color: rgba(192, 22, 26, 0.75) !important;
+}
+
+/* ============================================================
+   16. SERVICES / PROGRAMS TAB ACTIVE NAV-LINK
+   ============================================================ */
+.nav-link.active {
+  color: #C0161A !important;
+  border-bottom: 2px solid #C0161A !important;
+}
+
+.nav-link:hover {
+  color: #C0161A !important;
+}
+
+/* ============================================================
+   17. PORTFOLIO / PROGRAM OVERLAY CIRCLE
+   ============================================================ */
+.portfolio-overlay .bg-primary,
+.position-absolute.bg-primary.round-64 {
+  background-color: #C0161A !important;
+}
+
+/* ============================================================
+   18. FOOTER
+   ============================================================ */
+footer,
+.footer,
+section:last-of-type > .container > .row:last-child {
+  /* Keep footer dark */
+  background-color: #1A1A1A;
+}
+
+.footer-menu a:hover {
+  color: #C0161A !important;
+}
+
+/* ============================================================
+   19. SCROLLBAR ACCENT (optional polish)
+   ============================================================ */
+::-webkit-scrollbar-thumb {
+  background-color: #C0161A;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  background-color: #f5f5f5;
+}
+
+/* ============================================================
+   20. SELECTION COLOR
+   ============================================================ */
+::selection {
+  background-color: rgba(192, 22, 26, 0.2);
+  color: #1A1A1A;
+}
+
+/* ============================================================
+   21. PROGRAMS SLIDER & CARDS
+   ============================================================ */
+.program-slide-item {
+  padding: 10px 0; /* adds breathing room for card hover translateY */
+}
+
+.program-card {
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  background-color: #2B2B2B !important; /* Matches --bs-secondary */
+}
+
+.program-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(192, 22, 26, 0.4) !important; /* Crimson primary border transition */
+  box-shadow: 0 12px 30px rgba(192, 22, 26, 0.2);
+}
+
+.program-image-wrapper {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  width: 100%;
+}
+
+.program-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.program-card:hover .program-card-img {
+  transform: scale(1.06);
+}
+
+/* Custom owl-dots styling for the programs carousel */
+.services-slider-container .owl-dots {
+  text-align: center;
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.services-slider-container .owl-dot {
+  border: none;
+  background: none;
+  padding: 0;
+}
+
+.services-slider-container .owl-dot span {
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.2) !important;
+  transition: all 0.3s ease;
+}
+
+.services-slider-container .owl-dot.active span {
+  background-color: #C0161A !important;
+  transform: scale(1.2);
+}
+
+/* ============================================================
+   22. WHITE INLINE NAVBAR OVERRIDES
+   ============================================================ */
+.header {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+  padding: 10px 0 !important;
+  transition: all 0.3s ease-in-out !important;
+}
+
+.header.fixed-header {
+  background-color: #ffffff !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06) !important;
+  padding: 6px 0 !important;
+}
+
+/* Increase logo size in header */
+.header .logo-dark img {
+  max-height: 80px !important;
+}
+
+
+/* Navigation items styling */
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header-nav .nav-link {
+  color: #1A1A1A !important;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 8px 16px;
+  position: relative;
+  transition: color 0.25s ease;
+}
+
+.header-nav .nav-link:hover,
+.header-nav .nav-link.active {
+  color: #C0161A !important;
+}
+
+/* Underline effect on hover */
+.header-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 16px;
+  width: 0;
+  height: 2px;
+  background-color: #C0161A;
+  transition: width 0.25s ease;
+}
+
+.header-nav .nav-link:hover::after,
+.header-nav .nav-link.active::after {
+  width: calc(100% - 32px);
+}
+
+/* Ensure mobile toggler button works on white background */
+.toggle-menu {
+  background-color: #F5F5F5 !important;
+  border: 1px solid rgba(0, 0, 0, 0.05) !important;
+}
+
+.toggle-menu .menu-icon {
+  color: #1A1A1A !important;
+}
+
+.header.fixed-header .toggle-menu {
+  background-color: #F5F5F5 !important;
+}
+
+.header.fixed-header .toggle-menu .menu-icon {
+  color: #1A1A1A !important;
+}
+
+/* Tweak outline button to match dark text on white header */
+.header .btn-outline-light.border-dark {
+  border-color: #1A1A1A !important;
+  color: #1A1A1A !important;
+}
+.header .btn-outline-light.border-dark:hover {
+  background-color: #1A1A1A !important;
+  color: #ffffff !important;
+}
+
+/* ============================================================
+   23. DARK MODE CUSTOM OVERRIDES
+   ============================================================ */
+[data-bs-theme=dark] {
+  --bs-body-bg:             #121212;
+  --bs-body-bg-rgb:         18, 18, 18;
+  --bs-body-color:          rgba(255, 255, 255, 0.72);
+  --bs-body-color-rgb:      255, 255, 255;
+  --bs-heading-color:       #ffffff;
+  --bg-light-gray:          #1E1E1E;
+  --bs-light-gray:          #1E1E1E;
+  --bs-gray-200:            #262626;
+  --bs-border-color:        rgba(255, 255, 255, 0.12);
+  
+  --bs-dark:                #ffffff;
+  --bs-dark-rgb:            255, 255, 255;
+}
+
+/* Force dark mode overrides on core classes */
+[data-bs-theme=dark] body {
+  background-color: #121212 !important;
+  color: rgba(255, 255, 255, 0.72) !important;
+}
+
+[data-bs-theme=dark] .bg-white {
+  background-color: #1A1A1A !important;
+}
+
+[data-bs-theme=dark] .card {
+  background-color: #1E1E1E !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-bs-theme=dark] .bg-light-gray {
+  background-color: #1E1E1E !important;
+}
+
+[data-bs-theme=dark] .text-dark {
+  color: #ffffff !important;
+}
+
+[data-bs-theme=dark] .text-opacity-70 {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
+[data-bs-theme=dark] .border,
+[data-bs-theme=dark] .border-bottom,
+[data-bs-theme=dark] .border-top {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-bs-theme=dark] .header {
+  background-color: #121212 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-bs-theme=dark] .header-nav .nav-link {
+  color: #ffffff !important;
+}
+
+[data-bs-theme=dark] .header-nav .nav-link:hover,
+[data-bs-theme=dark] .header-nav .nav-link.active {
+  color: #C0161A !important;
+}
+
+[data-bs-theme=dark] .header .logo-dark img {
+  background-color: #ffffff;
+  padding: 4px;
+  border-radius: 8px;
+}
+
+[data-bs-theme=dark] .toggle-menu {
+  background-color: #262626 !important;
+  border: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+[data-bs-theme=dark] .toggle-menu .menu-icon {
+  color: #ffffff !important;
+}
+
+[data-bs-theme=dark] .header-menu .header-link {
+  color: #ffffff !important;
+}
+
+[data-bs-theme=dark] .dropdown-menu {
+  background-color: #1E1E1E !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+[data-bs-theme=dark] .dropdown-menu p,
+[data-bs-theme=dark] .dropdown-menu a {
+  color: #ffffff !important;
+}
+
+[data-bs-theme=dark] .form-control {
+  background-color: #262626 !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+  color: #ffffff !important;
+}
+
+[data-bs-theme=dark] .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.4) !important;
+}
+
+[data-bs-theme=dark] .footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+[data-bs-theme=dark] .bg-light-gray h2,
+[data-bs-theme=dark] .bg-light-gray p,
+[data-bs-theme=dark] .bg-light-gray h4 {
+  color: #ffffff !important;
+}
+
+/* Day/Night Theme Toggle Buttons styling */
+#theme-toggle,
+#theme-toggle-mobile {
+  cursor: pointer;
+  transition: all 0.25s ease;
+  background-color: #F5F5F5 !important;
+}
+
+#theme-toggle:hover,
+#theme-toggle-mobile:hover {
+  background-color: #e5e5e5 !important;
+  transform: scale(1.05);
+}
+
+[data-bs-theme=dark] #theme-toggle,
+[data-bs-theme=dark] #theme-toggle-mobile {
+  background-color: #262626 !important;
+}
+
+[data-bs-theme=dark] #theme-toggle:hover,
+[data-bs-theme=dark] #theme-toggle-mobile:hover {
+  background-color: #333333 !important;
+}
+
+[data-bs-theme=dark] #theme-toggle iconify-icon,
+[data-bs-theme=dark] #theme-toggle-mobile iconify-icon {
+  color: #ffc107 !important; /* Gold moon/sun in dark mode */
+}
+
